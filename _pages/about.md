@@ -82,8 +82,6 @@ In 2026, I will lead or participate in the following research topics:
   In *Computer Engineering 计算机工程*. (<span style="color:red">中文核心</span>)
 
 ## Preprints
-- [FuncGuard: Function-level Smart Contract Generation through Context-aware and Self-verifying LLM Agents.]()<br>
-  <span style="color: blue;">**Ben Wang**</span>, Yanxiang Tong, Hai Dong, Yan Xiao, Lingxiao Jiang, Pengcheng Zhang\*.<br>
 - [PrefSCom: Preference-Optimized Fine-Tuning for Faithful Smart Contract Comment Generation]()<br>
   <span style="color: blue;">**Ben Wang**</span>, Yanxiang Tong, Hai Dong, Yan Xiao, Lingxiao Jiang, Pengcheng Zhang\*.<br>
   
