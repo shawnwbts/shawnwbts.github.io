@@ -21,6 +21,7 @@ In 2026, I will lead or participate in the following research topics:
 - Smart Contract Vulnerability Detection
 
 # 🔥 News
+- *2026.12.04*: &nbsp;🎉 One paper was accepted by <span style="color: purple;">TOSEM</span>!
 - *2026.06.25*: &nbsp;🎉 Granted <span style="color: purple;">the 2026 Jiangsu Province Graduate Research Practice Innovation Program</span> from June 2026 to May 2027 (Grant 26CXJY1533).
 - *2026.05.28*: &nbsp;🎉 Awarded <span style="color: purple;"> the CSC Scholarship</span> and will join the research group of Prof. Lingxiao Jiang at Singapore Management University (SMU), Singapore, as a joint Ph.D. student from September 2026 to August 2027.
 - *2026.03*: &nbsp;🎉 One paper was accepted by <span style="color: purple;">ESWA</span>!
@@ -47,6 +48,9 @@ In 2026, I will lead or participate in the following research topics:
 </div> -->
 
 ## Selected Publications
+- [FuncGuard: Function-level Smart Contract Generation through Context-aware and Self-verifying LLM Agents.]()<br>
+  <span style="color: blue;">**Ben Wang**</span>, Yanxiang Tong, Hai Dong, Yan Xiao, Lingxiao Jiang, Pengcheng Zhang\*.<br>
+  In *ACM Transactions on Software Engineering and Methodology (TOSEM'26)*. (<span style="color:red">CCF-A, 中科院1区</span>)
 - [A Review of Learning-based Smart Contract Vulnerability Detection: A Perspective on Code Representation.](https://dl.acm.org/doi/abs/10.1145/3750042)<br>
   <span style="color: blue;">**Ben Wang**</span>, Yanxiang Tong\*, Shunhui Ji, Hai Dong, Xiapu Luo, Pengcheng Zhang\*.<br>
   In *ACM Transactions on Software Engineering and Methodology (TOSEM'25)*. (<span style="color:red">CCF-A, 中科院1区</span>)
