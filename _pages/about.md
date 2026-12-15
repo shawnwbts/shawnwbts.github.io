@@ -100,6 +100,7 @@ In 2026, I will lead or participate in the following research topics:
 ## Journal (Invited Reviewer)
 - ACM Transactions on Software Engineering and Methodology
 - IEEE Transactions on Reliability
+- Automated Software Engineering
 # 📖 Educations
 
 
