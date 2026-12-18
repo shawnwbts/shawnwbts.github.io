@@ -84,6 +84,8 @@ In 2026, I will lead or participate in the following research topics:
 ## Preprints
 - [PrefSCom: Preference-Optimized Fine-Tuning for Faithful Smart Contract Comment Generation]()<br>
   <span style="color: blue;">**Ben Wang**</span>, Yanxiang Tong, Hai Dong, Yan Xiao, Lingxiao Jiang, Pengcheng Zhang\*.<br>
+<!-- - [Mitigated or Merely Blocked? Rethinking How Automated Smart Contract Repair Is Evaluated]()<br>
+  <span style="color: blue;">**Ben Wang**</span>, Kaixuan Li, Yanxiang Tong, Yan Xiao, Lingxiao Jiang, Pengcheng Zhang\*.<br>-->
   
 <!-- - Two papers are currently under submission to TOSEM: one is in major revision, and the other is under review. -->
 <!-- - [Context-Aware Smart Contract Comment Generation Using Information Retrieval and Scenario-Driven Chain-of-Thought.](minor revisions)<br>
