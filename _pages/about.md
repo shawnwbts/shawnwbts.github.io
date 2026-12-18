@@ -48,7 +48,7 @@ In 2026, I will lead or participate in the following research topics:
 </div> -->
 
 ## Selected Publications
-- [FuncGuard: Function-level Smart Contract Generation through Context-aware and Self-verifying LLM Agents.]()<br>
+- [FuncGuard: Function-level Smart Contract Generation through Context-aware and Self-verifying LLM Agents.](https://dl.acm.org/doi/abs/10.1145/3874203)<br>
   <span style="color: blue;">**Ben Wang**</span>, Yanxiang Tong, Hai Dong, Yan Xiao, Lingxiao Jiang, Pengcheng Zhang\*.<br>
   In *ACM Transactions on Software Engineering and Methodology (TOSEM'26)*. (<span style="color:red">CCF-A, 中科院1区</span>)
 - [A Review of Learning-based Smart Contract Vulnerability Detection: A Perspective on Code Representation.](https://dl.acm.org/doi/abs/10.1145/3750042)<br>
